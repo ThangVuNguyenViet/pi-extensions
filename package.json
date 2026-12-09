@@ -1,0 +1,14 @@
+{
+  "name": "pi-extensions-fork",
+  "private": true,
+  "description": "ThangVuNguyenViet's fork of pringled/pi-extensions: installs only pi-background, with the stall rule and restart-surviving jobs. Not for upstream.",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./packages/pi-background/extensions/background.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}
